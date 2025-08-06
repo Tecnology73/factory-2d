@@ -1,0 +1,20 @@
+recipes:
+- iron_ingot:
+  name: "Iron Ingot"
+  productionSeconds: 1.0
+  ingredients:
+  - id: "iron_ore"
+    quantity: 1
+  products:
+  - id: "iron_ingot"
+    quantity: 1
+
+- copper_ingot:
+  name: "Copper Ingot"
+  productionSeconds: 1.0
+  ingredients:
+  - id: "copper_ore"
+    quantity: 1
+  products:
+  - id: "copper_ingot"
+    quantity: 1

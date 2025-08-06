@@ -1,0 +1,20 @@
+items:
+- iron_ore:
+  name: "Iron Ore"
+  description: ""
+  stackSize: 100
+
+- iron_ingot:
+  name: "Iron Ingot"
+  description: ""
+  stackSize: 100
+
+- copper_ore:
+  name: "Copper Ore"
+  description: ""
+  stackSize: 100
+
+- copper_ingot:
+  name: "Copper Ingot"
+  description: ""
+  stackSize: 100
